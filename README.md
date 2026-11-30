@@ -33,7 +33,7 @@ I'm a **full stack and mobile app developer** who enjoys turning ideas into clea
   </tr>
   <tr>
     <td><b>🟨 JavaScript</b></td>
-    <td><code>▰▰▰▰▰▰▰▰▱▱</code></td>
+    <td><code>▰▰▰▰▰▰▰▰▱▱</code></td> 
     <td align="right"><img src="https://img.shields.io/badge/85%25-D4B000?style=flat-square" alt="98%" /></td>
     <td rowspan="3" align="center" valign="middle">
         <b>⚙️ Backend &amp; APIs</b><br/>
