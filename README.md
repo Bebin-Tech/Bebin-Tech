@@ -20,7 +20,7 @@ I'm a **full stack and mobile app developer** who enjoys turning ideas into clea
   <tr>
     <td><b>🐍 Python</b></td>
     <td><code>▰▰▰▰▰▰▰▰▰▱</code></td>
-    <td align="right"><img src="https://img.shields.io/badge/90%25-3776AB?style=flat-square" alt="90%" /></td>
+    <td align="right"><img src="https://img.shields.io/badge/90%25-3776AB?style=flat-square" alt="95%" /></td>
     <td rowspan="2" align="center" valign="middle">
         <b>🎨 Frontend</b><br/>
         <img src="https://skillicons.dev/icons?i=react,vite,tailwind,materialui&theme=dark&perline=4" />
@@ -34,7 +34,7 @@ I'm a **full stack and mobile app developer** who enjoys turning ideas into clea
   <tr>
     <td><b>🟨 JavaScript</b></td>
     <td><code>▰▰▰▰▰▰▰▰▱▱</code></td>
-    <td align="right"><img src="https://img.shields.io/badge/85%25-D4B000?style=flat-square" alt="85%" /></td>
+    <td align="right"><img src="https://img.shields.io/badge/85%25-D4B000?style=flat-square" alt="98%" /></td>
     <td rowspan="3" align="center" valign="middle">
         <b>⚙️ Backend &amp; APIs</b><br/>
         <img src="https://skillicons.dev/icons?i=django,python&theme=dark&perline=4" /><br/>
