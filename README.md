@@ -79,7 +79,7 @@ I'm a **full stack and mobile app developer** who enjoys turning ideas into clea
     </td>
   </tr>
   <tr>
-    <td><b>⚡ C++</b></td>
+    <td><b>⚡ C#</b></td>
     <td><code>▰▰▰▰▰▰▱▱▱▱</code></td>
     <td align="right"><img src="https://img.shields.io/badge/65%25-00599C?style=flat-square" alt="65%" /></td>
   </tr>
