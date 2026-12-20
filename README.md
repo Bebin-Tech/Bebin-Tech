@@ -50,7 +50,7 @@ I'm a **full stack and mobile app developer** who enjoys turning ideas into clea
     <td align="right"><img src="https://img.shields.io/badge/80%25-1572B6?style=flat-square" alt="80%" /></td>
   </tr>
   <tr>
-    <td><b>🗄️ SQL</b></td>
+    <td><b> SQL</b></td>
     <td><code>▰▰▰▰▰▰▰▰▱▱</code></td>
     <td align="right"><img src="https://img.shields.io/badge/80%25-4479A1?style=flat-square" alt="80%" /></td>
   </tr>
@@ -108,7 +108,7 @@ I'm a **full stack and mobile app developer** who enjoys turning ideas into clea
     </td>
   </tr>
   <tr>
-    <td><b>🦀 Rust</b></td>
+    <td><b> Rust</b></td>
     <td><code>▰▰▰▰▱▱▱▱▱▱</code></td>
     <td align="right"><img src="https://img.shields.io/badge/45%25-B7410E?style=flat-square" alt="45%" /></td>
   </tr>
